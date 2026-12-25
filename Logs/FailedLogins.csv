@@ -1,0 +1,3851 @@
+"TimeCreated","Id","Message"
+"12/25/2026 11:06:18 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DESKTOP-E3KI48K$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006D
+	Sub Status:		0xC000006A
+
+Process Information:
+	Caller Process ID:	0x8dc
+	Caller Process Name:	C:\Windows\System32\svchost.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	127.0.0.1
+	Source Port:		0
+
+Detailed Authentication Information:
+	Logon Process:		User32 
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 11:01:40 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0xDF4F9
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006D
+	Sub Status:		0xC000006A
+
+Process Information:
+	Caller Process ID:	0x38bc
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 10:21:00 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 10:20:40 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 10:20:09 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:25:20 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:20:19 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1d40
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:19:46 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:19:19 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:18:53 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:15:17 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 9:11:46 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:55:26 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:55:00 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:53:11 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:50:05 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:49:05 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:26:46 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:23:30 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:22:52 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:21:43 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:21:29 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:20:30 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:18:13 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:17:40 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:17:27 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:14:26 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x21d4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/25/2026 8:13:59 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1e88
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 5:11:06 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1da4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 5:09:39 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1da4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 4:55:36 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1da4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 4:39:39 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1da4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 4:39:33 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x3ca8
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:37:32 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x4700
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:36:56 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x36DB3
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x9b4
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:35:36 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DESKTOP-E3KI48K$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1318
+	Caller Process Name:	C:\Windows\System32\DriverStore\FileRepository\asussci2.inf_amd64_197d319fab43e0fe\ASUSSoftwareManager\AsusSoftwareManager.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:26:25 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x3EECD
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x41f0
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:02:10 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1434
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:01:59 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6128
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:01:54 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x314c
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:01:44 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x2b90
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:01:39 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5e00
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:01:31 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x3e58
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:00:52 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1a84
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:00:36 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x30cc
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:00:30 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x4ba0
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 3:00:01 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x2fc8
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:59:44 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5840
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:59:35 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1688
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:58:35 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x2760
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:58:19 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x3aa4
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:58:11 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0xd90
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:57:26 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x29fc
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:51:35 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x68bc
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:49:18 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x3f50
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:30:33 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1b0c
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:30:20 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1b0c
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:28:54 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1b0c
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:28:23 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1d84
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:26:49 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:26:08 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:26:04 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:25:01 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x9b0
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:24:50 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:24:32 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 2:23:53 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x5548
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 1:29:27 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 1:24:52 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 1:24:47 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 1:23:33 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 12:44:45 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 12:16:20 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 12:07:33 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 12:05:24 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1d08
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 12:01:20 PM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x6198
+	Caller Process Name:	C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 11:52:42 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1d08
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"12/24/2026 11:51:14 AM","4625","An account failed to log on.
+
+Subject:
+	Security ID:		S-1-5-21-1594826249-2016907517-1052476572-1001
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+	Logon ID:		0x32F07E9C
+
+Logon Type:			2
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		ASUS
+	Account Domain:		DESKTOP-E3KI48K
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006E
+	Sub Status:		0xC000006E
+
+Process Information:
+	Caller Process ID:	0x1d08
+	Caller Process Name:	C:\Program Files\Google\Chrome\Application\chrome.exe
+
+Network Information:
+	Workstation Name:	DESKTOP-E3KI48K
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+The Process Information fields indicate which account and process on the system requested the logon.
+
+The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
